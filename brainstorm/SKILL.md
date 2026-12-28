@@ -17,4 +17,4 @@ Spend the most time on what's hardest to change later:
 
 Then write the spec, with the names and schema we agreed on. Save it to `SPEC.md` or a
 GitHub issue, whichever I asked for. If I didn't say, ask. Show me an issue before you
-create it.
+create it, and check with me before replacing a `SPEC.md` for something else.

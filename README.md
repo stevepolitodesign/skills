@@ -30,8 +30,8 @@ Run [`/setup-repo`][2] once per repo. Then, for each change:
 If you'd rather stay at the keyboard, skip step 3. Build it with Claude, then run
 [`/open-pr`][7].
 
-Unattended runs follow the same steps: build, `/verify`, `/code-review --fix`,
-then `/open-pr`. To change them, edit the numbered lists in
+Unattended runs follow the same steps: build, `/verify`, a review against the
+spec, `/code-review --fix`, then `/open-pr`. To change them, edit the numbered lists in
 [`/hand-off`][5] and [`/fan-out`][6].
 
 Only you can start these skills, except [`/open-pr`][7], which those runs need to

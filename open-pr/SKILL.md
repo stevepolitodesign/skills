@@ -5,12 +5,15 @@ description: Open a pull request with evidence that the change works. Use whenev
 
 Open a PR for this branch. $ARGUMENTS
 
-First, run the app and capture the change working: a video if it's a flow or anything
+First, check the branch. Commit any of your own work that's left. If we're on the default
+branch, or there are changes you didn't make, stop and ask me.
+
+Then run the app and capture the change working: a video if it's a flow or anything
 that moves, otherwise screenshots, with before and after where that helps. If there's
 nothing to see, use the command and its output. Use test data only, and keep the files
 out of the commits.
 
-Then write the description in this shape. Keep the blank lines, or GitHub won't render
+Write the description in this shape. Keep the blank lines, or GitHub won't render
 the Markdown inside:
 
 ```markdown
