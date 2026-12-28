@@ -23,8 +23,7 @@ Then give it these steps, in order:
 4. Run /code-review --fix once, then rerun the checks and commit.
 5. Run /open-pr to open the PR. Leave the merge to me.
 
-Save it to `prompt.txt`, keep that out of commits, and show it to me. Tell me if the tests or `SPEC.md` still
-need to be committed or pushed, and if the run won't have /open-pr.
+Save it to `prompt.txt`, keep that out of commits, and show it to me. Tell me if the tests or `SPEC.md` still need to be committed or pushed, and if the run won't have /open-pr.
 
 Then help me start it from where I am, but don't start it yourself:
 

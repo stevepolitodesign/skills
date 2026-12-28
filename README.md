@@ -2,13 +2,9 @@
 
 [![skills.sh](https://skills.sh/b/stevepolitodesign/skills)](https://skills.sh/stevepolitodesign/skills)
 
-A small set of skills for handing work to Claude and trusting the PR that comes
-back. Most are short prompts I'd otherwise type over and over. For everything
-else, I use the [built-in commands][1].
+A small set of skills for handing work to Claude and trusting the PR that comes back. Most are short prompts I'd otherwise type over and over. For everything else, I use the [built-in commands][1].
 
-Most are based on [Rethinking Claude Code best practices][17] and
-[Best practices for Claude Code][18]. The PR format comes from
-[Hide your slop PR descriptions][16].
+Most are based on [Rethinking Claude Code best practices][17] and [Best practices for Claude Code][18]. The PR format comes from [Hide your slop PR descriptions][16].
 
 ## Installation
 
@@ -26,19 +22,15 @@ Or from your shell:
 claude plugin install stevepolitodesign-skills --marketplace stevepolitodesign/skills
 ```
 
-Either one also makes the skills available in the desktop app's local sessions. To
-get the latest version later:
+Either one also makes the skills available in the desktop app's local sessions. To get the latest version later:
 
 ```bash
 claude plugin update stevepolitodesign-skills@stevepolitodesign
 ```
 
-For cloud sessions, add `stevepolitodesign/skills` as a marketplace in your
-[claude.ai account][23] and turn the plugin on there. They can't see plugins
-installed on your machine.
+For cloud sessions, add `stevepolitodesign/skills` as a marketplace in your [claude.ai account][23] and turn the plugin on there. They can't see plugins installed on your machine.
 
-If another skill has the same name, use the full one, like
-`/stevepolitodesign-skills:brainstorm`.
+If another skill has the same name, use the full one, like `/stevepolitodesign-skills:brainstorm`.
 
 ### Other agents
 
@@ -50,34 +42,23 @@ npx skills@latest add stevepolitodesign/skills
 
 Run [`/setup-repo`][2] once per repo. Then, for each change:
 
-1. [`/brainstorm`][3] turns a rough idea into a spec, with the names and schema
-   settled. It saves to `SPEC.md` or a GitHub issue.
-2. [`/generate-acceptance-tests`][4] writes the tests that say when it's done.
-   Review these closely, since the rest of the work is measured against them.
-3. [`/hand-off`][5] writes the prompt for an unattended run, which ends in a PR.
-   Use [`/fan-out`][6] instead to split the work across several sessions.
+1. [`/brainstorm`][3] turns a rough idea into a spec, with the names and schema settled. It saves to `SPEC.md` or a GitHub issue.
+2. [`/generate-acceptance-tests`][4] writes the tests that say when it's done. Review these closely, since the rest of the work is measured against them.
+3. [`/hand-off`][5] writes the prompt for an unattended run, which ends in a PR. Use [`/fan-out`][6] instead to split the work across several sessions.
 
-If you'd rather stay at the keyboard, skip step 3. Build it with Claude, then run
-[`/open-pr`][7].
+If you'd rather stay at the keyboard, skip step 3. Build it with Claude, then run [`/open-pr`][7].
 
-Unattended runs follow the same steps: build, `/verify`, a review against the
-spec, `/code-review --fix`, then `/open-pr`. To change them, edit the numbered lists in
-[`/hand-off`][5] and [`/fan-out`][6].
+Unattended runs follow the same steps: build, `/verify`, a review against the spec, `/code-review --fix`, then `/open-pr`. To change them, edit the numbered lists in [`/hand-off`][5] and [`/fan-out`][6].
 
-Only you can start these skills, except [`/open-pr`][7], which those runs need to
-start themselves. For cloud runs, make sure it's [available there](#claude-code), or
-commit it to the repo's `.claude/skills/`.
+Only you can start these skills, except [`/open-pr`][7], which those runs need to start themselves. For cloud runs, make sure it's [available there](#claude-code), or commit it to the repo's `.claude/skills/`.
 
 ### Understanding
 
-Handing off the work doesn't mean handing off the understanding. Use these at any
-point, on a spec, a PR or code you didn't write:
+Handing off the work doesn't mean handing off the understanding. Use these at any point, on a spec, a PR or code you didn't write:
 
-- [`/understand`][19] questions you with the [Socratic method][22] until you can
-  explain it yourself.
+- [`/understand`][19] questions you with the [Socratic method][22] until you can explain it yourself.
 - [`/eli5`][20] explains it in super simple terms, with an analogy.
-- [`/visualize`][21] draws a flow or process as a decision table, state diagram or
-  sequence diagram, using Mermaid.
+- [`/visualize`][21] draws a flow or process as a decision table, state diagram or sequence diagram, using Mermaid.
 
 ## Formatting
 
