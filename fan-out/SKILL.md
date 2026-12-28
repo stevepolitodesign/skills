@@ -15,7 +15,7 @@ and what's out of scope. If it gets stuck or a test looks wrong, it should push 
 has and say what's blocking it. Then give it these steps, in order:
 
 1. Build until the checks and its own acceptance tests pass. Don't edit the acceptance tests.
-2. Run /verify to try the change in the real app.
+2. Try the change yourself in the real app, with /verify if you have it. Passing tests aren't enough: it's not done until you've seen it work. If you can't run it, say so in the PR.
 3. Have one fresh subagent compare the diff with the spec, skip style, and fix the gaps that hold up.
 4. Run /code-review --fix once, then rerun the checks and commit.
 5. Run /open-pr to open the PR. Leave the merge to me.
