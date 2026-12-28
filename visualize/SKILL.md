@@ -13,6 +13,4 @@ Read the real code or spec first, then pick what fits:
 - **State diagram** when something moves between statuses. Use a `mermaid` code block.
 - **Sequence diagram** when several parts talk to each other in order. Use a `mermaid` code block.
 
-Use one unless a second shows something the first can't. Use real names, include the
-failure paths, and keep it small enough to read at a glance. Tell me about any gaps or
-cases nothing handles.
+Use one unless a second shows something the first can't. Use real names, include the failure paths, and keep it small enough to read at a glance. Tell me about any gaps or cases nothing handles.
