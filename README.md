@@ -3,8 +3,12 @@
 [![skills.sh](https://skills.sh/b/stevepolitodesign/skills)](https://skills.sh/stevepolitodesign/skills)
 
 A small set of skills for handing work to Claude and trusting the PR that comes
-back. Most are short prompts I'd otherwise type over and over.
-For everything else, I use the [built-in commands][1].
+back. Most are short prompts I'd otherwise type over and over. For everything
+else, I use the [built-in commands][1].
+
+Most are based on [Rethinking Claude Code best practices][17] and
+[Best practices for Claude Code][18]. The PR format comes from
+[Hide your slop PR descriptions][16].
 
 ## Installation
 
@@ -34,6 +38,17 @@ Only you can start these skills, except [`/open-pr`][7], which those runs need t
 start themselves. Cloud sessions can't see skills installed on your machine, so
 commit it to the repo's `.claude/skills/` or enable it in your claude.ai account.
 
+### Understanding
+
+Handing off the work doesn't mean handing off the understanding. Use these at any
+point, on a spec, a PR or code you didn't write:
+
+- [`/understand`][19] questions you with the [Socratic method][22] until you can
+  explain it yourself.
+- [`/eli5`][20] explains it in super simple terms, with an analogy.
+- [`/visualize`][21] draws a flow or process as a decision table, state diagram or
+  sequence diagram, using Mermaid.
+
 ## Sources
 
 | Skill | Based on |
@@ -61,3 +76,9 @@ commit it to the repo's `.claude/skills/` or enable it in your claude.ai account
 [14]: https://claude.dev/blog/rethinking-claude-code-best-practices/#let-one-session-start-the-others
 [15]: https://code.claude.com/docs/en/best-practices#give-claude-a-check-to-run
 [16]: https://simonwillison.net/2026/Nov/9/details-summary/
+[17]: https://claude.dev/blog/rethinking-claude-code-best-practices/
+[18]: https://code.claude.com/docs/en/best-practices
+[19]: understand/SKILL.md
+[20]: eli5/SKILL.md
+[21]: visualize/SKILL.md
+[22]: https://en.wikipedia.org/wiki/Socratic_method

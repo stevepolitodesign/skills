@@ -9,6 +9,9 @@
     "./generate-acceptance-tests",
     "./hand-off",
     "./fan-out",
-    "./open-pr"
+    "./open-pr",
+    "./understand",
+    "./eli5",
+    "./visualize"
   ]
 }
