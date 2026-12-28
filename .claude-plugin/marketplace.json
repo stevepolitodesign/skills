@@ -1,0 +1,12 @@
+{
+  "name": "stevepolitodesign",
+  "description": "Steve Polito's Claude Code plugins",
+  "owner": { "name": "Steve Polito" },
+  "plugins": [
+    {
+      "name": "stevepolitodesign-skills",
+      "source": "./",
+      "description": "A small set of skills for handing work to Claude and trusting the PR that comes back"
+    }
+  ]
+}

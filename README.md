@@ -12,7 +12,37 @@ Most are based on [Rethinking Claude Code best practices][17] and
 
 ## Installation
 
+### Claude Code
+
+In a session:
+
 ```
+/plugin install stevepolitodesign-skills --marketplace stevepolitodesign/skills
+```
+
+Or from your shell:
+
+```bash
+claude plugin install stevepolitodesign-skills --marketplace stevepolitodesign/skills
+```
+
+Either one also makes the skills available in the desktop app's local sessions. To
+get the latest version later:
+
+```bash
+claude plugin update stevepolitodesign-skills@stevepolitodesign
+```
+
+For cloud sessions, add `stevepolitodesign/skills` as a marketplace in your
+[claude.ai account][23] and turn the plugin on there. They can't see plugins
+installed on your machine.
+
+If another skill has the same name, use the full one, like
+`/stevepolitodesign-skills:brainstorm`.
+
+### Other agents
+
+```bash
 npx skills@latest add stevepolitodesign/skills
 ```
 
@@ -35,8 +65,8 @@ spec, `/code-review --fix`, then `/open-pr`. To change them, edit the numbered l
 [`/hand-off`][5] and [`/fan-out`][6].
 
 Only you can start these skills, except [`/open-pr`][7], which those runs need to
-start themselves. Cloud sessions can't see skills installed on your machine, so
-commit it to the repo's `.claude/skills/` or enable it in your claude.ai account.
+start themselves. For cloud runs, make sure it's [available there](#claude-code), or
+commit it to the repo's `.claude/skills/`.
 
 ### Understanding
 
@@ -82,3 +112,4 @@ point, on a spec, a PR or code you didn't write:
 [20]: eli5/SKILL.md
 [21]: visualize/SKILL.md
 [22]: https://en.wikipedia.org/wiki/Socratic_method
+[23]: https://claude.ai/customize/plugins
