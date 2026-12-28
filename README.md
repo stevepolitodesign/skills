@@ -79,6 +79,10 @@ point, on a spec, a PR or code you didn't write:
 - [`/visualize`][21] draws a flow or process as a decision table, state diagram or
   sequence diagram, using Mermaid.
 
+## Formatting
+
+Run `npm ci` once, then `npm run format` before you commit. CI runs `npm run format:check` and fails if a file isn't formatted.
+
 ## Sources
 
 | Skill | Based on |
