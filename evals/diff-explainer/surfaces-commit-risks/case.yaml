@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: diff-explainer-surfaces-commit-risks
-context:
-  scaffold_script: fixture.sh

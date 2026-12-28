@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: multi-lens-review-empty-diff
-context:
-  scaffold_script: fixture.sh

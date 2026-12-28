@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: eli5-no-analogy
-context:
-  scaffold_script: scaffold.sh
