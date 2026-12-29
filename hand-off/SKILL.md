@@ -7,11 +7,19 @@ disable-model-invocation: true
 
 Write the prompt for an unattended run of this: $ARGUMENTS
 
+First, find this task's acceptance tests, the ones from /generate-acceptance-tests, and the approved commit, which holds them as I approved them. If you can't tell which they are, ask me. Don't finish the prompt until both of these are true:
+
+- The tests are committed, with no uncommitted changes. If not, ask me to commit them.
+- The approved commit is pushed and in the history of the branch the run starts from. If not, tell me what to push or which branch to use.
+
+If the task has no acceptance tests, say so in the prompt and leave out everything else about them, including step 5.
+
 The new session sees none of this conversation. Tell it:
 
 - the goal, why it matters, and what's out of scope
 - where the spec is. If it's a GitHub issue, link it and copy its text into the prompt too
-- what it may touch, and that the acceptance tests are off limits
+- what it may touch
+- the path of each acceptance test file and the full SHA of the approved commit. It can't edit, move, delete or skip those files, but it can add or update other tests
 - to make small decisions itself and commit as it goes
 - to push what it has and say what's blocking it if it gets stuck or a test looks wrong
 
@@ -21,9 +29,10 @@ Then give it these steps, in order:
 2. Try the change yourself in the real app, with /verify if you have it. Passing tests aren't enough: it's not done until you've seen it work. If you can't run it, say so in the PR.
 3. Have one fresh subagent compare the diff with the spec, skip style, and fix the gaps that hold up.
 4. Run /code-review --fix once, then rerun the checks and commit.
-5. Run /open-pr to open the PR. Leave the merge to me.
+5. From the repo root, run `git diff <approved commit> -- <acceptance test files>`, with both filled in. If any differ, leave them as they are and flag it in the PR, under "Risk" in the details: which files, what changed and why. If the diff won't run, flag that there too. A flag isn't permission to edit them.
+6. Run /open-pr to open the PR. Leave the merge to me.
 
-Save it to `prompt.txt`, keep that out of commits, and show it to me. Tell me if the tests or `SPEC.md` still need to be committed or pushed, and if the run won't have /open-pr.
+Save it to `prompt.txt`, keep that out of commits, and show it to me. Tell me if `SPEC.md` still needs to be committed or pushed, and if the run won't have /open-pr.
 
 Then help me start it from where I am, but don't start it yourself:
 
