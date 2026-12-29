@@ -1,8 +1,7 @@
 ---
 name: hand-off
-description: Write the prompt for an unattended run.
+description: Write the prompt for an unattended run. Use only when the user asks for it.
 argument-hint: "[task, spec path or issue]"
-disable-model-invocation: true
 ---
 
 Write the prompt for an unattended run of this: $ARGUMENTS
@@ -33,9 +32,9 @@ Then give it these steps, in order:
 5. Before opening any PR, even if you got stuck, run `git diff <approved commit> -- <acceptance test files>`, with both filled in, from the repo root. If any differ, leave them as they are and flag it in the PR, under "Risk" in the details: which files, what changed and why. If the diff won't run, flag that there too. A flag isn't permission to edit them.
 6. Run /open-pr to open the PR. Leave the merge to me.
 
-Save it to `prompt.txt`, keep that out of commits, and show it to me. Tell me if `SPEC.md` still needs to be committed or pushed, and if the run won't have /open-pr.
+Save it to `prompt.txt`, keep that out of commits, and show it to me. If there's more than one task, save a separate prompt file for each, like `prompt-<task>.txt`, and keep them all out of commits. Tell me if `SPEC.md` still needs to be committed or pushed, and if the run won't have /open-pr.
 
-Then help me start it from where I am, but don't start it yourself:
+Then help me start it from where I am, but don't start it yourself unless I asked you to:
 
 - **Terminal:** give me the command.
 - **Desktop app:** offer it as a new session I can start with a click. If you can't, tell me which environment, branch and permission mode to pick, and I'll paste the prompt.

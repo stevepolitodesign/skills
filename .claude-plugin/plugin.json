@@ -8,7 +8,6 @@
     "./brainstorm",
     "./generate-acceptance-tests",
     "./hand-off",
-    "./fan-out",
     "./open-pr",
     "./understand",
     "./eli5",
