@@ -7,10 +7,11 @@ disable-model-invocation: true
 
 Write the prompt for an unattended run of this: $ARGUMENTS
 
-First, find this task's acceptance tests, the ones from /generate-acceptance-tests, and the approved commit, which holds them as I approved them. If you can't tell which they are, ask me. Don't finish the prompt until both of these are true:
+First, find this task's acceptance tests, the ones from /generate-acceptance-tests, and the approved commit, which holds them as I approved them. If you can't tell which they are, ask me. Don't finish the prompt until all of these are true:
 
 - The tests are committed, with no uncommitted changes. If not, ask me to commit them.
 - The approved commit is pushed and in the history of the branch the run starts from. If not, tell me what to push or which branch to use.
+- Every path you list exists in the approved commit. `git diff` says nothing about a path that doesn't.
 
 If the task has no acceptance tests, say so in the prompt and leave out everything else about them, including step 5.
 
