@@ -48,7 +48,7 @@ Run [`/setup-repo`][2] once per repo. Then, for each change:
 
 If you'd rather stay at the keyboard, skip step 3. Build it with Claude, then run [`/open-pr`][7].
 
-Unattended runs follow the same steps: build, `/verify`, a review against the spec, `/code-review --fix`, then `/open-pr`. To change them, edit the numbered lists in [`/hand-off`][5] and [`/fan-out`][6].
+Unattended runs follow the same steps: build, `/verify`, a review against the spec, `/code-review --fix`, a check that the acceptance tests haven't changed, then `/open-pr`. To change them, edit the numbered lists in [`/hand-off`][5] and [`/fan-out`][6].
 
 Only you can start these skills, except [`/open-pr`][7], which those runs need to start themselves. For cloud runs, make sure it's [available there](#claude-code), or commit it to the repo's `.claude/skills/`.
 
