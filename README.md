@@ -2,7 +2,7 @@
 
 [![skills.sh](https://skills.sh/b/stevepolitodesign/skills)](https://skills.sh/stevepolitodesign/skills)
 
-A small set of skills for handing work to Claude and trusting the PR that comes back. Most are short prompts I'd otherwise type over and over. For everything else, I use the [built-in commands][1].
+A simple set of skills optimized for general-purpose software development across tech stacks. For everything else, I use the [built-in commands][1].
 
 Most are based on [Rethinking Claude Code best practices][17] and [Best practices for Claude Code][18]. The PR format comes from [Hide your slop PR descriptions][16].
 
