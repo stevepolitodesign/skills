@@ -44,13 +44,29 @@ Run [`/setup-repo`][2] once per repo. Then, for each change:
 
 1. [`/brainstorm`][3] turns a rough idea into a spec, with the names and schema settled. It saves to `SPEC.md` or a GitHub issue.
 2. [`/generate-acceptance-tests`][4] writes the tests that say when it's done. Review these closely, since the rest of the work is measured against them.
-3. [`/hand-off`][5] writes the prompt for an unattended run, which ends in a PR. Use [`/fan-out`][6] instead to split the work across several sessions.
+3. [`/hand-off`][5] writes the prompt for an unattended run, which ends in a PR.
 
 If you'd rather stay at the keyboard, skip step 3. Build it with Claude, then run [`/open-pr`][7].
 
-Unattended runs follow the same steps: build, `/verify`, a review against the spec, `/code-review --fix`, a check that the acceptance tests haven't changed, then `/open-pr`. To change them, edit the numbered lists in [`/hand-off`][5] and [`/fan-out`][6].
+Unattended runs follow the same steps: build, `/verify`, a review against the spec, `/code-review --fix`, a check that the acceptance tests haven't changed, then `/open-pr`. To change them, edit the numbered list in [`/hand-off`][5].
 
-Only you can start these skills, except [`/open-pr`][7], which those runs need to start themselves. For cloud runs, make sure it's [available there](#claude-code), or commit it to the repo's `.claude/skills/`.
+Claude can start [`/open-pr`][7] itself, which those runs need. It can also start [`/generate-acceptance-tests`][4] and [`/hand-off`][5], but only when you ask. Only you can start the rest.
+
+### Running several specs at once
+
+You can run several specs from one main session. Use [`/brainstorm`][3] to write a GitHub issue for each, then ask for the tests:
+
+> Run /generate-acceptance-tests for [issues], each in its own session.
+
+Each session pushes its tests to its own branch, gives you the full commit SHA, and stops. Review them, then ask for the builds:
+
+> The tests for [issues] are approved. Use /hand-off for each and start the builds in separate sessions. Don't run two that touch the same files.
+
+Each build ends in a PR for you to merge.
+
+In the desktop app, a session Claude starts usually waits as a card, so click it to start the session.
+
+New sessions need these skills too. For cloud sessions, make sure they're [available there](#claude-code), or commit them to the repo's `.claude/skills/`.
 
 ### Understanding
 
@@ -72,7 +88,6 @@ Run `npm ci` once, then `npm run format` before you commit. CI runs `npm run for
 | [`/brainstorm`][3] | [Brainstorm with Claude first][9] |
 | [`/generate-acceptance-tests`][4] | [Write the tests first][10] |
 | [`/hand-off`][5] | [Let Claude run without you][11], [Review against your spec][12], [Run your checks in a hook][13] |
-| [`/fan-out`][6] | [Let one session start the others][14] |
 | [`/open-pr`][7] | [Run your checks in a hook][13], [Give Claude a check to run][15], [Hide your slop PR descriptions][16] |
 
 [1]: https://code.claude.com/docs/en/commands
@@ -80,7 +95,6 @@ Run `npm ci` once, then `npm run format` before you commit. CI runs `npm run for
 [3]: brainstorm/SKILL.md
 [4]: generate-acceptance-tests/SKILL.md
 [5]: hand-off/SKILL.md
-[6]: fan-out/SKILL.md
 [7]: open-pr/SKILL.md
 [8]: https://claude.dev/blog/rethinking-claude-code-best-practices/#give-claude-a-bigger-task
 [9]: https://code.claude.com/docs/en/best-practices#brainstorm-with-claude-first
@@ -88,7 +102,6 @@ Run `npm ci` once, then `npm run format` before you commit. CI runs `npm run for
 [11]: https://code.claude.com/docs/en/best-practices#let-claude-run-without-you
 [12]: https://code.claude.com/docs/en/best-practices#review-against-your-spec
 [13]: https://claude.dev/blog/rethinking-claude-code-best-practices/#run-your-checks-in-a-hook
-[14]: https://claude.dev/blog/rethinking-claude-code-best-practices/#let-one-session-start-the-others
 [15]: https://code.claude.com/docs/en/best-practices#give-claude-a-check-to-run
 [16]: https://simonwillison.net/2026/Nov/9/details-summary/
 [17]: https://claude.dev/blog/rethinking-claude-code-best-practices/
