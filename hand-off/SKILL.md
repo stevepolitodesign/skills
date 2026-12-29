@@ -29,7 +29,7 @@ Then give it these steps, in order:
 2. Try the change yourself in the real app, with /verify if you have it. Passing tests aren't enough: it's not done until you've seen it work. If you can't run it, say so in the PR.
 3. Have one fresh subagent compare the diff with the spec, skip style, and fix the gaps that hold up.
 4. Run /code-review --fix once, then rerun the checks and commit.
-5. From the repo root, run `git diff <approved commit> -- <acceptance test files>`, with both filled in. If any differ, leave them as they are and flag it in the PR, under "Risk" in the details: which files, what changed and why. If the diff won't run, flag that there too. A flag isn't permission to edit them.
+5. Before opening any PR, even if you got stuck, run `git diff <approved commit> -- <acceptance test files>`, with both filled in, from the repo root. If any differ, leave them as they are and flag it in the PR, under "Risk" in the details: which files, what changed and why. If the diff won't run, flag that there too. A flag isn't permission to edit them.
 6. Run /open-pr to open the PR. Leave the merge to me.
 
 Save it to `prompt.txt`, keep that out of commits, and show it to me. Tell me if `SPEC.md` still needs to be committed or pushed, and if the run won't have /open-pr.

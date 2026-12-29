@@ -17,7 +17,7 @@ Each session sees none of this conversation, so give it the goal, its part of th
 2. Try the change yourself in the real app, with /verify if you have it. Passing tests aren't enough: it's not done until you've seen it work. If you can't run it, say so in the PR.
 3. Have one fresh subagent compare the diff with the spec, skip style, and fix the gaps that hold up.
 4. Run /code-review --fix once, then rerun the checks and commit.
-5. From the repo root, run `git diff <approved commit> -- <acceptance test files>`, with both filled in. If any differ, leave them as they are and flag it in the PR, under "Risk" in the details: which files, what changed and why. If the diff won't run, flag that there too. A flag isn't permission to edit them.
+5. Before opening any PR, even if you got stuck, run `git diff <approved commit> -- <acceptance test files>`, with both filled in, from the repo root. If any differ, leave them as they are and flag it in the PR, under "Risk" in the details: which files, what changed and why. If the diff won't run, flag that there too. A flag isn't permission to edit them.
 6. Run /open-pr to open the PR. Leave the merge to me.
 
 Before you start, check that each session will have /open-pr, the spec, and only its own task's failing tests, and that its approved commit is pushed and in the history of the branch it starts from. Tell me what still needs to be committed or pushed. Then wait for my go-ahead. If a session comes back without proof for a step, send it back.
