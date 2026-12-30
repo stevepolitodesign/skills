@@ -2,7 +2,6 @@
 name: visualize
 description: Draw a flow or process as a decision table, state diagram or sequence diagram.
 argument-hint: "[flow or process]"
-disable-model-invocation: true
 ---
 
 Help me see how this works: $ARGUMENTS

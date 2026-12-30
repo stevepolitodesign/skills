@@ -2,7 +2,6 @@
 name: eli5
 description: Explain something in super simple terms, with an analogy.
 argument-hint: "[code, tool, process or concept]"
-disable-model-invocation: true
 ---
 
 Explain this like I'm five: $ARGUMENTS
