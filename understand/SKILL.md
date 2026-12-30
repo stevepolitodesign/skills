@@ -2,7 +2,6 @@
 name: understand
 description: Help me understand something with the Socratic method.
 argument-hint: "[code, PR, spec or concept]"
-disable-model-invocation: true
 ---
 
 Help me understand this with the Socratic method: $ARGUMENTS

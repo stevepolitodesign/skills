@@ -50,7 +50,7 @@ If you'd rather stay at the keyboard, skip step 3. Build it with Claude, then ru
 
 Unattended runs follow the same steps: build, `/verify`, a review against the spec, `/code-review --fix`, a check that the acceptance tests haven't changed, then `/open-pr`. To change them, edit the numbered list in [`/hand-off`][5].
 
-Claude can start [`/open-pr`][7] itself, which those runs need. It can also start [`/generate-acceptance-tests`][4] and [`/hand-off`][5], but only when you ask. Only you can start the rest.
+Only you can start [`/setup-repo`][2]. Claude can start the rest itself, but only starts [`/generate-acceptance-tests`][4] and [`/hand-off`][5] when you ask.
 
 ### Running several specs at once
 

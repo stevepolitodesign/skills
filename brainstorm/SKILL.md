@@ -2,7 +2,6 @@
 name: brainstorm
 description: Interview me about an idea, then write the spec.
 argument-hint: "[rough idea]"
-disable-model-invocation: true
 ---
 
 I want to build this, but haven't thought it through: $ARGUMENTS
