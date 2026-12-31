@@ -76,6 +76,17 @@ Handing off the work doesn't mean handing off the understanding. Use these at an
 - [`/eli5`][20] explains it in super simple terms, with an analogy.
 - [`/visualize`][21] draws a flow or process as a decision table, state diagram or sequence diagram, using Mermaid.
 
+### Suggesting a workflow
+
+Some work goes better with several agents than with one pass. Claude starts [`/suggest-workflow`][24] itself when it sees one of two signals, and runs a workflow only if you say yes:
+
+- **Many good answers**, like naming a model or designing a page. Agents come up with options and filter them, or run a tournament if you have a shortlist.
+- **Unknown cause**, like a test that fails now and then. Agents form competing theories, and others try to disprove each one.
+
+A workflow here means Claude Code's [dynamic workflows][25], not GitHub Actions. It costs more tokens than one pass.
+
+This skill needs **Dynamic workflows** turned on. You'll find it in `/config`. On Pro, it's off by default. When it's off, the skill stays quiet.
+
 ## Formatting
 
 Run `npm ci` once, then `npm run format` before you commit. CI runs `npm run format:check` and fails if a file isn't formatted.
@@ -89,6 +100,7 @@ Run `npm ci` once, then `npm run format` before you commit. CI runs `npm run for
 | [`/generate-acceptance-tests`][4] | [Write the tests first][10] |
 | [`/hand-off`][5] | [Let Claude run without you][11], [Review against your spec][12], [Run your checks in a hook][13] |
 | [`/open-pr`][7] | [Run your checks in a hook][13], [Give Claude a check to run][15], [Hide your slop PR descriptions][16] |
+| [`/suggest-workflow`][24] | [A harness for every task: dynamic workflows in Claude Code][26] |
 
 [1]: https://code.claude.com/docs/en/commands
 [2]: setup-repo/SKILL.md
@@ -111,3 +123,6 @@ Run `npm ci` once, then `npm run format` before you commit. CI runs `npm run for
 [21]: visualize/SKILL.md
 [22]: https://en.wikipedia.org/wiki/Socratic_method
 [23]: https://claude.ai/customize/plugins
+[24]: suggest-workflow/SKILL.md
+[25]: https://code.claude.com/docs/en/workflows
+[26]: https://claude.dev/blog/a-harness-for-every-task-dynamic-workflows-in-claude-code/
