@@ -11,6 +11,7 @@
     "./open-pr",
     "./understand",
     "./eli5",
-    "./visualize"
+    "./visualize",
+    "./suggest-workflow"
   ]
 }
