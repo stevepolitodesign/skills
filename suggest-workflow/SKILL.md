@@ -10,7 +10,7 @@ Do the work the normal way, without mentioning workflows, if any of these is tru
 
 - You don't have the `Workflow` tool. Don't change the setting that turns it on.
 - The prompt says nobody is around to answer.
-- You already asked me about this decision or problem, whatever I answered. A new one gets its own ask, even after a no.
+- You already asked me about this decision or problem, and this isn't my answer. A new one gets its own ask, even after a no.
 - It's a small choice, it's already decided, or the cause is already clear.
 
 Otherwise, pick the pattern that fits:
