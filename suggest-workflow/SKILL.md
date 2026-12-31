@@ -1,6 +1,6 @@
 ---
 name: suggest-workflow
-description: Suggest a dynamic workflow, and run it only on a yes. Start this yourself, before doing the work, when the user asks for something with many good answers that will be hard to change or that other people will see, like naming part of the domain or designing a page, even if they already have a shortlist. Also when nobody knows the cause of a problem, like a failure that comes and goes or fixes that didn't work. Not for small or private choices, work that's already decided, errors that point to their cause, a decision they already said no for, or unattended runs. Needs the Workflow tool, so without it, don't start this.
+description: Suggest a dynamic workflow, and run it only on a yes. Start this yourself, at any point in a session and before doing the work, when the user asks for something with many good answers that will be hard to change or that other people will see, like naming part of the domain or designing a page, even if they already have a shortlist. Also when nobody knows the cause of a problem, like a failure that comes and goes or fixes that didn't work. Not for small or private choices, work that's already decided, errors that point to their cause, a decision or problem you already asked about, or unattended runs. Needs the Workflow tool, so without it, don't start this.
 argument-hint: "[decision or problem]"
 ---
 
@@ -10,8 +10,8 @@ Do the work the normal way, without mentioning workflows, if any of these is tru
 
 - You don't have the `Workflow` tool. Don't change the setting that turns it on.
 - The prompt says nobody is around to answer.
-- I already said no for this decision or problem. A no covers only that one.
-- It's a small choice, or the cause is already clear.
+- You already asked me about this decision or problem, whatever I answered. A new one gets its own ask, even after a no.
+- It's a small choice, it's already decided, or the cause is already clear.
 
 Otherwise, pick the pattern that fits:
 
@@ -28,4 +28,4 @@ Read what you need to make the suggestion specific, but don't edit anything, ans
 
 End with one yes or no question: should you run it?
 
-If I say yes, call the `Workflow` tool, with any changes I asked for in the script. If I say no, do the work in one pass and don't suggest it again for that decision or problem.
+If I say yes, call the `Workflow` tool, with any changes I asked for in the script. If I say no, do the work in one pass.
